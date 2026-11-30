@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-Integrate user reviews and ratings to improve artist discovery, add virtual gallery tours for remote viewing of artists' work, and implement a feature for artists to schedule live sessions or workshops.
+Integrate user reviews and ratings to boost artist credibility, implement a recommendation system based on user preferences, and add a feature for artists to showcase their work through virtual galleries.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
