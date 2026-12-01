@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-By incorporating user reviews and ratings, integrating social media profiles, and adding a feature to filter by genre or style, the Local Artists Directory can significantly improve user engagement and discovery of local talent.
+Improve the user experience and functionality of the Local Artists Directory by integrating real-time artist availability, adding social media sharing options, and implementing a rating system to help users discover and support local artists better.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
