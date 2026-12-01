@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T20:12:46.133Z",
+  "updatedAt": "2026-12-01T23:19:14.946Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory with Cutting-Edge Features",
-  "summary": "By integrating real-time data and interactive tools, the Local Artists Directory can become a more engaging platform for discovering local talent. This will help artists showcase their work better and attract more visitors.",
+  "headline": "Enhance Local Artists Directory",
+  "summary": "By integrating real-time data from public trend signals, the Local Artists Directory can offer more relevant and up-to-date information on local artists. This will help users discover new talent and support their community.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8955
+      "score": 8958
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8055
+      "score": 8071
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5301
+      "score": 5313
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4929
+      "score": 4935
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4532
+      "score": 4576
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4499
+      "score": 4521
     }
   ]
 }
