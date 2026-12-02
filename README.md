@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-Integrate real-time data and user feedback to improve the discovery of local artists. Implement a feature for artists to showcase their work through interactive galleries, and incorporate AI-driven recommendations based on user preferences.
+Integrate real-time artist updates and user feedback mechanisms to improve the local artists directory. Implement a feature for users to create portfolios, showcasing their work and connecting with potential clients.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
