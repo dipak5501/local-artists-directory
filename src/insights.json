@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T08:38:52.918Z",
+  "updatedAt": "2026-12-02T11:45:27.010Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory",
-  "summary": "Integrate real-time data from local events and exhibitions, implement AI-driven recommendations for user preferences, and add a feature to allow artists to showcase their work through virtual galleries.",
+  "summary": "Improve the user experience and functionality of the Local Artists Directory by integrating real-time artist availability, adding virtual gallery tours, and implementing a recommendation system based on user preferences.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8982
+      "score": 8989
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8107
+      "score": 8120
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5379
+      "score": 5412
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4957
+      "score": 4973
     },
     {
       "source": "github_search",
-      "title": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "score": 4730
+      "title": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 4864
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 4718
+      "score": 4831
     }
   ]
 }
