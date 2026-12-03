@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T07:46:50.906Z",
+  "updatedAt": "2026-12-03T10:53:59.849Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory with Trend Signals",
-  "summary": "By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work, improving user engagement and discoverability. This will involve updating the app to include real-time artist activity insights and promoting local events.",
+  "headline": "Enhance Local Artists Directory with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Artists Directory can better highlight popular artists and trends in local art communities, improving user engagement and discovery. This will involve updating the app to reflect current artistic movements and preferences.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 9068
+      "score": 9071
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8227
+      "score": 8250
     },
     {
       "source": "github_search",
       "title": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 5861
+      "score": 5969
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5614
+      "score": 5640
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 5283
+      "score": 5329
     },
     {
       "source": "github_search",
-      "title": "ProjectLeonida/mandy",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 5247
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5320
     }
   ]
 }
