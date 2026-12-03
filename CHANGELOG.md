@@ -5345,3 +5345,21 @@ Signals:
 - QuixiAI/nvdriver
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
+
+## 2026-12-03 — web-learn-2026-12-03T07
+
+Enhance Local Artists Directory with Trend Signals
+
+By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work, improving user engagement and discoverability. This will involve updating the app to include real-time artist activity insights and promoting local events.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
