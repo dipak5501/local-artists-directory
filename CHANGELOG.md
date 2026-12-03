@@ -5399,3 +5399,21 @@ Signals:
 - QuixiAI/nvdriver
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-03 — web-learn-2026-12-03T17
+
+Enhance Local Artists Directory with Public Trend Signals
+
+By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work. This will help users discover new talent more effectively and support local communities through art.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm
