@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Artists Directory with Cutting-Edge Technologies
+**Latest:** Enhance Local Artists Directory Security and User Experience
 
-By integrating post-quantum security measures and leveraging open-weight AI models, the Local Artists Directory can improve user trust and expand its capabilities. Enhancements will focus on security, performance, and artist discovery features.
+To improve the security and user experience of the Local Artists Directory, focus on implementing HTTPS for secure connections, integrating a clean ad-free interface, and leveraging AI for personalized artist recommendations.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
