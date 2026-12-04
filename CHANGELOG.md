@@ -5489,3 +5489,21 @@ Signals:
 - EL4CTEO/fast-anything
 - wrong-nebula/forma
 - alesha-pro/llm.asm
+
+## 2026-12-04 — web-learn-2026-12-04T08
+
+Enhance Local Artists Directory with Public Trend Signals
+
+By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work, enhancing user engagement and discovery. This improvement will leverage real-time data to highlight popular artists and trends in the local art scene.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- 4lwayz/portwatch-vi
+- nvdriver/nvdriver
+- wrong-nebula/forma
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm
