@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T03:24:43.320Z",
+  "updatedAt": "2026-12-05T06:31:43.834Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory",
-  "summary": "By integrating public trend signals, the Local Artists Directory can improve user engagement and discoverability. This will help local artists showcase their work more effectively to a broader audience.",
+  "summary": "By integrating real-time data from public trend signals, the Local Artists Directory can offer more relevant and engaging content to users. This will help artists gain visibility and attract potential clients or collaborators.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 7915
+      "score": 8109
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6683
+      "score": 6706
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5859
+      "score": 5888
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5486
+      "score": 5531
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4850
+      "score": 4867
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4576
+      "score": 4596
     }
   ]
 }
