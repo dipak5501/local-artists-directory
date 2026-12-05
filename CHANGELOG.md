@@ -5597,3 +5597,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-05 — web-learn-2026-12-05T03
+
+Enhance Local Artists Directory
+
+By integrating public trend signals, the Local Artists Directory can improve user engagement and discoverability. This will help local artists showcase their work more effectively to a broader audience.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
