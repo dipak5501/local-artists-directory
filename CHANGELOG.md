@@ -5759,3 +5759,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-06 — web-learn-2026-12-06T07
+
+Enhance Local Artists Directory
+
+Improve the user experience by integrating real-time artist availability checks and adding a feature to save favorite artists. Implement a recommendation system based on users' past interactions with local artists.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
