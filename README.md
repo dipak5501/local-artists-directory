@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-Integrate user-generated content and real-time trends to attract more artists and viewers. Implement a feature for users to save their favorite artists and receive notifications about new works or events. Optimize the app’s search functionality to include filters based on location, genre, and popularity.
+Integrate user feedback and analytics to improve the discovery of local artists. Implement real-time search capabilities for better user experience, and add a feature to showcase artist stories and backgrounds to enrich content.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
