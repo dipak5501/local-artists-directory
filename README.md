@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-Integrate real-time artist updates and user feedback to improve the discovery experience. Implement SVG support for high-quality artwork display, ensuring artists' work is showcased effectively. Add a feature for users to leave ratings and reviews to help others find their preferred local artists.
+Improve the user experience and functionality of the Local Artists Directory by integrating real-time artist availability, adding social media integration for artists' profiles, and implementing a recommendation system based on user preferences.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
