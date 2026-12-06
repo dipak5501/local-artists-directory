@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T16:50:49.884Z",
+  "updatedAt": "2026-12-06T19:58:05.932Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory",
-  "summary": "Integrate user feedback and community engagement features to improve the Local Artists Directory, making it more interactive and useful for both artists and art enthusiasts. Implement machine learning algorithms to suggest relevant local artists based on user preferences.",
+  "summary": "By integrating public trend signals, the Local Artists Directory can improve user engagement and discoverability. This will help local artists gain more visibility while providing users with a richer experience.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 10900
+      "score": 11043
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7268
+      "score": 7302
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6302
+      "score": 6335
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5784
+      "score": 5803
+    },
+    {
+      "source": "github_search",
+      "title": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "score": 5155
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4972
-    },
-    {
-      "source": "github_search",
-      "title": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4780
+      "score": 4982
     }
   ]
 }
