@@ -5939,3 +5939,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-07 — web-learn-2026-12-07T14
+
+Enhance Local Artists Directory for Offline Viewing and Security
+
+To improve the Local Artists Directory, focus on adding LoRa support for offline viewing of artist profiles and integrating FreeCAD updates to enhance design tools for artists. Ensure security by implementing RCE protections similar to those in TeamViewer.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Hardware design rules you should never break
+- NSA weighing restrictions on AI-powered cryptography work
+- RCE Exploit in TeamViewer
+- FreeCAD 26.3 released, moving to three releases a year
+- No Internet, No Problem: LoRa for an Off-Grid Alpine Hut

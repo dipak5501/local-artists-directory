@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Artists Directory
+**Latest:** Enhance Local Artists Directory for Offline Viewing and Security
 
-Improve the user experience by integrating real-time artist availability checks and adding virtual gallery tours. Enhance search functionality with advanced filters based on location, genre, and medium.
+To improve the Local Artists Directory, focus on adding LoRa support for offline viewing of artist profiles and integrating FreeCAD updates to enhance design tools for artists. Ensure security by implementing RCE protections similar to those in TeamViewer.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
