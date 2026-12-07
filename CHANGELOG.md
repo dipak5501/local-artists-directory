@@ -5867,3 +5867,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - gamingwithhomie/larp
+
+## 2026-12-07 — web-learn-2026-12-07T02
+
+Enhance Local Artists Directory with Trending Features
+
+Integrate real-time artist updates and interactive features based on user engagement to boost the visibility of local artists. Implement a recommendation system using machine learning algorithms to suggest artists based on user preferences.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- larpcity/larp
+- nexu-io/opengame
