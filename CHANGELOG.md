@@ -6029,3 +6029,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-08 — web-learn-2026-12-08T06
+
+Enhance Local Artists Directory
+
+Improve the Local Artists Directory by integrating real-time artist updates and adding interactive features to engage users more deeply with local art scenes. Enhance user experience through better categorization of artists based on location and genre.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
