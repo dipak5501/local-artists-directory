@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T20:53:55.566Z",
+  "updatedAt": "2026-12-08T00:01:09.596Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory",
-  "summary": "To improve the Local Artists Directory, focus on integrating user feedback mechanisms and improving search functionality. Additionally, implement a feature to showcase artists' work through interactive galleries.",
+  "summary": "Improve the Local Artists Directory by integrating user feedback and leveraging public trend signals to enhance discoverability, artist profiles, and community engagement features. This will help attract more visitors and support local artists effectively.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 12564
+      "score": 12687
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 8938
+      "score": 9241
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7547
+      "score": 7571
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6555
+      "score": 6574
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6031
+      "score": 6040
     },
     {
       "source": "github_search",
-      "title": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "score": 5050
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5058
     }
   ]
 }

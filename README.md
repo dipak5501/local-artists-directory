@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-To improve the Local Artists Directory, focus on integrating user feedback mechanisms and improving search functionality. Additionally, implement a feature to showcase artists' work through interactive galleries.
+Improve the Local Artists Directory by integrating user feedback and leveraging public trend signals to enhance discoverability, artist profiles, and community engagement features. This will help attract more visitors and support local artists effectively.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
