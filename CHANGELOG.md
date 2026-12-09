@@ -6227,3 +6227,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - gary23w/f-ck_data_brokers
+
+## 2026-12-09 — web-learn-2026-12-09T16
+
+Enhance Local Artists Directory
+
+Improve the Local Artists Directory by integrating user feedback and social media trends to better showcase local artists, their work, and community engagement. Enhance discoverability through advanced search filters and personalized recommendations.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- gary23w/f-ck_data_brokers
