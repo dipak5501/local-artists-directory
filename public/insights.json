@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T21:49:22.618Z",
+  "updatedAt": "2026-12-09T00:56:05.628Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory",
-  "summary": "Improve the user experience and functionality of the Local Artists Directory to better showcase local artists and their work, making it a go-to platform for art enthusiasts and collectors.",
+  "summary": "To improve the Local Artists Directory, focus on integrating user reviews and ratings to enhance discoverability. Implement a feature for artists to showcase their work in virtual galleries, and add a notification system for upcoming local events.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 13857
+      "score": 13983
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 11790
+      "score": 12035
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7724
-    },
-    {
-      "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6727
-    },
-    {
-      "source": "github_search",
-      "title": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "score": 6247
+      "score": 7738
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5709
+      "score": 5764
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 5057
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 3562
     }
   ]
 }
