@@ -6317,3 +6317,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T08
+
+Enhance Local Artists Directory
+
+Improve the user experience and functionality of the Local Artists Directory by integrating real-time artist availability, adding virtual gallery tours, and implementing a rating system based on viewer feedback.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
