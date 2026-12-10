@@ -6371,3 +6371,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T17
+
+Enhance Local Artists Directory with Public Trend Signals
+
+Integrate user-generated content and social media trends to improve the discoverability of local artists, ensuring the app remains relevant and engaging for users. Implement a recommendation system based on user preferences and recent trends.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
