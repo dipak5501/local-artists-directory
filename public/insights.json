@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T17:21:35.876Z",
+  "updatedAt": "2026-12-10T20:28:23.240Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory with Public Trend Signals",
-  "summary": "Integrate user-generated content and social media trends to improve the discoverability of local artists, ensuring the app remains relevant and engaging for users. Implement a recommendation system based on user preferences and recent trends.",
+  "headline": "Enhance Local Artists Directory",
+  "summary": "By integrating real-time user feedback and social media trends, the Local Artists Directory can offer more personalized recommendations to users. Implementing a feature that showcases artists based on their recent activity will attract more engagement.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17047
+      "score": 17266
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15398
+      "score": 15498
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7913
+      "score": 7929
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6874
+      "score": 6909
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5676
+      "score": 5725
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 4200
+      "score": 4460
     }
   ]
 }
