@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T05:49:02.983Z",
+  "updatedAt": "2026-12-11T08:56:05.806Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory",
-  "summary": "Improve the user experience and functionality of the Local Artists Directory by integrating public trend signals, such as community engagement features and artist profile optimization.",
+  "headline": "Enhance Local Artists Directory with Public Trend Signals",
+  "summary": "Integrate user-generated content and community feedback to improve the discoverability of local artists. Implement features that support interactive experiences, such as virtual tours or live events, to engage users more deeply.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17676
+      "score": 17826
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15712
+      "score": 15781
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6991
-    },
-    {
-      "source": "github_search",
-      "title": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5920
+      "score": 7014
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 5537
+      "score": 6092
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 5994
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4236
+      "score": 4259
     }
   ]
 }
