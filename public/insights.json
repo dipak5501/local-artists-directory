@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T15:09:57.197Z",
+  "updatedAt": "2026-12-11T18:16:17.152Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory",
-  "summary": "Improve the user experience and functionality of the Local Artists Directory by integrating real-time artist updates, adding interactive portfolio features, and implementing a community rating system.",
+  "summary": "By incorporating public trend signals, the Local Artists Directory can improve user engagement and discoverability. Integrating AI-driven recommendations and community feedback will help users find local artists more efficiently.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 18153
+      "score": 18288
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15939
+      "score": 15993
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 7146
+      "score": 7596
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7059
+      "score": 7075
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6130
+      "score": 6181
     },
     {
       "source": "github_search",
-      "title": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4307
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 4492
     }
   ]
 }
