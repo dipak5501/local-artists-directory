@@ -6443,3 +6443,21 @@ Signals:
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
 - tiann/iDroid
+
+## 2026-12-11 — web-learn-2026-12-11T05
+
+Enhance Local Artists Directory
+
+Improve the user experience and functionality of the Local Artists Directory by integrating public trend signals, such as community engagement features and artist profile optimization.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
+- tiann/iDroid
