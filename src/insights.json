@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T08:56:05.806Z",
+  "updatedAt": "2026-12-11T12:02:57.574Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory with Public Trend Signals",
-  "summary": "Integrate user-generated content and community feedback to improve the discoverability of local artists. Implement features that support interactive experiences, such as virtual tours or live events, to engage users more deeply.",
+  "headline": "Enhance Local Artists Directory",
+  "summary": "Integrate user reviews and ratings to enhance artist profiles, add virtual gallery tours for remote viewing, and implement a recommendation system based on user preferences.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17826
+      "score": 17986
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15781
+      "score": 15858
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7014
+      "score": 7037
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 6092
+      "score": 6596
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5994
+      "score": 6062
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4259
+      "score": 4284
     }
   ]
 }
