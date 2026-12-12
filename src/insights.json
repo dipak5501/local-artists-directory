@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T19:12:21.374Z",
+  "updatedAt": "2026-12-12T22:19:48.988Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory",
-  "summary": "By integrating user feedback and leveraging public trends, the Local Artists Directory can improve its discoverability and engagement. This will help local artists showcase their work more effectively to potential clients and art enthusiasts.",
+  "headline": "Enhance Local Artists Directory with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Artists Directory can provide more relevant and engaging content for users. This will help in showcasing local artists' works to a broader audience and enhancing user engagement.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 19212
+      "score": 19427
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16427
+      "score": 16464
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 9844
+      "score": 9974
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7197
+      "score": 7208
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6451
+      "score": 6467
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 5651
+      "score": 5735
     }
   ]
 }
