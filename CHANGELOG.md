@@ -6893,3 +6893,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-14 — web-learn-2026-12-14T11
+
+Enhance Local Artists Directory
+
+Integrate real-time artist availability and booking features to improve user engagement, and leverage AI for personalized recommendations based on user preferences and local events.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
