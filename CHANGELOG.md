@@ -6857,3 +6857,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-14 — web-learn-2026-12-14T05
+
+Enhance Local Artists Directory
+
+Improve the user experience and functionality of the Local Artists Directory by integrating real-time artist availability, adding a feature for user reviews, and implementing a search filter based on location and genre.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
