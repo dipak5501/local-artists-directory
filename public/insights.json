@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14T18:00:47.207Z",
+  "updatedAt": "2026-12-14T21:08:10.055Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory",
-  "summary": "To improve the Local Artists Directory, focus on integrating user reviews and ratings to enhance discovery, adding virtual gallery tours for a more immersive experience, and implementing AI-based recommendations based on user preferences.",
+  "summary": "Improve the user experience and functionality of the Local Artists Directory to better showcase local talent and attract more visitors. This can be achieved by integrating real-time artist availability, adding interactive features like virtual tours, and implementing a robust search filter system.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 25857
+      "score": 26008
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16926
+      "score": 16953
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 12792
+      "score": 12887
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 9549
+      "score": 9781
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7427
+      "score": 7440
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7325
+      "score": 7352
     }
   ]
 }

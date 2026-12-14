@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-To improve the Local Artists Directory, focus on integrating user reviews and ratings to enhance discovery, adding virtual gallery tours for a more immersive experience, and implementing AI-based recommendations based on user preferences.
+Improve the user experience and functionality of the Local Artists Directory to better showcase local talent and attract more visitors. This can be achieved by integrating real-time artist availability, adding interactive features like virtual tours, and implementing a robust search filter system.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
