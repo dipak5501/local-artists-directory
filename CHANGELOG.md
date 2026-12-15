@@ -7019,3 +7019,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - HKUDS/Game-Anything
+
+## 2026-12-15 — web-learn-2026-12-15T09
+
+Enhance Local Artists Directory
+
+Integrate real-time trends and user feedback to improve the discovery of local artists, ensuring the app remains relevant and engaging. Implement AI-driven recommendations for personalized artist suggestions based on user preferences.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- HKUDS/Game-Anything
