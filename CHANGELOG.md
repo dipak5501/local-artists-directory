@@ -6983,3 +6983,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-15 — web-learn-2026-12-15T03
+
+Enhance Local Artists Directory
+
+By integrating user feedback and leveraging public trend signals, the Local Artists Directory can improve discoverability of local artists and their work. This will attract more visitors and support for local talent.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
