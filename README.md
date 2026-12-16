@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Artists Directory with Public Trend Signals
+**Latest:** Enhance Local Artists Directory with Trending Features
 
-By integrating public trend signals, the Local Artists Directory can offer more personalized and relevant artist recommendations to users. This will improve user engagement and satisfaction by leveraging cutting-edge technologies in AI and machine learning.
+By integrating public trend signals, the Local Artists Directory can offer more engaging and interactive experiences for users to discover local artists. This will help in boosting user engagement and artist visibility.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
