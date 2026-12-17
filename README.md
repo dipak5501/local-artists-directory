@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory
 
-Integrate AI-driven recommendations to personalize user experiences and improve artist discovery. Implement real-time analytics for better insights into popular artists and trends. Enhance the app with interactive features like live2D avatars for artist profiles.
+To improve the Local Artists Directory, focus on integrating user-generated content features and AI-driven recommendations to enhance discoverability. Additionally, implement a live chat feature for direct artist communication.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
