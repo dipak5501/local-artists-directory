@@ -7343,3 +7343,21 @@ Signals:
 - skuza-oss/vodka
 - HKUDS/Game-Anything
 - 51bodila/all-uncensored-ai
+
+## 2026-12-17 — web-learn-2026-12-17T17
+
+Enhance Local Artists Directory with Public Trend Signals
+
+By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work. This improvement will attract more visitors and support for local talent.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- tiann/iDroid
+- skuza-oss/vodka
+- HKUDS/Game-Anything
+- 51bodila/all-uncensored-ai

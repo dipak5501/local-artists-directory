@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T14:44:50.060Z",
+  "updatedAt": "2026-12-17T17:51:36.845Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory with Public Trend Signals",
-  "summary": "By integrating features from popular projects like freefall and iDroid, the Local Artists Directory can improve user engagement and functionality. This will help artists showcase their work more effectively and attract a wider audience.",
+  "summary": "By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work. This improvement will attract more visitors and support for local talent.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 23700
+      "score": 24538
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 15202
+      "score": 15351
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 12956
+      "score": 13083
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8173
+      "score": 8196
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7269
+      "score": 7340
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4690
+      "score": 4693
     }
   ]
 }

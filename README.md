@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory with Public Trend Signals
 
-By integrating features from popular projects like freefall and iDroid, the Local Artists Directory can improve user engagement and functionality. This will help artists showcase their work more effectively and attract a wider audience.
+By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work. This improvement will attract more visitors and support for local talent.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
