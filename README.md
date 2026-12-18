@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory with Public Trend Signals
 
-By integrating features from popular repositories like freefall and opensky, the Local Artists Directory can improve user engagement through interactive artist profiles and real-time data updates. This will help artists gain more visibility and connect better with their audience.
+By integrating real-time public trend signals, the Local Artists Directory can offer more relevant and engaging content to users, enhancing their experience in discovering local artists. This improvement will leverage data from various sources to provide personalized recommendations and insights.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
