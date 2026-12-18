@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T15:47:29.475Z",
+  "updatedAt": "2026-12-18T18:54:21.971Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory with Trending Features",
-  "summary": "Integrate real-time artist updates and interactive features to attract more users, improve user engagement, and showcase local artists' work effectively.",
+  "headline": "Enhance Local Artists Directory with Public Trend Signals",
+  "summary": "Integrate interactive live2D models and explainer videos to showcase artists' work, and use AI trading insights for personalized recommendations based on user preferences.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 29352
+      "score": 29940
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 16065
+      "score": 16142
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 13816
+      "score": 13930
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8346
+      "score": 8363
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7848
+      "score": 7896
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 5460
+      "score": 5561
     }
   ]
 }
