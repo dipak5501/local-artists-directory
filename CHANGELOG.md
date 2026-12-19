@@ -7613,3 +7613,21 @@ Signals:
 - anthropics/rattle
 - skuza-oss/vodka
 - HKUDS/Game-Anything
+
+## 2026-12-19 — web-learn-2026-12-19T16
+
+Enhance Local Artists Directory with Trending AI Technologies
+
+Integrate advanced AI features to improve the user experience and discoverability of local artists, leveraging natural language processing and video generation capabilities.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- skuza-oss/vodka
+- HKUDS/Game-Anything
