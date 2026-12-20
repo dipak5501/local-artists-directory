@@ -7703,3 +7703,21 @@ Signals:
 - tiann/iDroid
 - 51bodila/all-uncensored-ai
 - saadkamal/opensky
+
+## 2026-12-20 — web-learn-2026-12-20T08
+
+Enhance Local Artists Directory with Public Trend Signals
+
+Integrate real-time public trend signals to provide users with the latest local artist insights, improve discoverability through AI-driven recommendations, and enhance user engagement by incorporating interactive features based on trending topics.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- 51bodila/all-uncensored-ai
+- saadkamal/opensky
