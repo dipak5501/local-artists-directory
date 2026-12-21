@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory with Public Trend Signals
 
-Integrate AI-driven recommendations and user feedback mechanisms to improve the discovery experience for local artists, making it more engaging and personalized. Implement real-time updates through web push notifications to keep users informed about new artist additions and events.
+By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work, enhancing user engagement and discovery. This improvement will focus on leveraging AI for personalized recommendations and community interaction.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
