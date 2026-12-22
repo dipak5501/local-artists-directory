@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory with Public Trend Signals
 
-Integrate real-time analytics and user engagement tools to boost the visibility of local artists, while incorporating AI-driven insights for personalized recommendations.
+Integrate real-time artist data and interactive features to boost user engagement. Implement AI-driven recommendations for personalized experiences, and incorporate multimedia tools for artists to showcase their work.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
