@@ -7937,3 +7937,21 @@ Signals:
 - the-shop/mitnc
 - tiann/iDroid
 - jonathanmuller/NoModem
+
+## 2026-12-22 — web-learn-2026-12-22T01
+
+Enhance Local Artists Directory with Public Trend Signals
+
+By integrating public trend signals, the Local Artists Directory can offer more personalized and relevant artist recommendations to users. This will enhance user engagement and discoverability of local artists.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- tiann/iDroid
+- jonathanmuller/NoModem
