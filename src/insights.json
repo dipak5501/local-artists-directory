@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T13:48:48.299Z",
+  "updatedAt": "2026-12-22T16:57:27.866Z",
   "app": "Local Artists Directory",
   "headline": "Enhance Local Artists Directory with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work, attracting more visitors and fostering a vibrant community of art enthusiasts. This improvement will leverage AI-driven insights to recommend relevant artists based on user preferences and trends.",
+  "summary": "By integrating real-time data from public AI and analytics projects, the Local Artists Directory can offer more personalized recommendations and insights into local artists' trends. This will help users discover new talents and support local creativity.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 39566
+      "score": 39807
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 30955
+      "score": 31192
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 21269
+      "score": 21548
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 18547
+      "score": 18726
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 10279
+      "score": 10386
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8390
+      "score": 8398
     }
   ]
 }
