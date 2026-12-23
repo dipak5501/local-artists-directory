@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory with AI Trends
 
-Integrate AI-driven recommendations and chatbots to improve user engagement, and leverage natural language processing for artist profiles. These updates will make the Local Artists Directory more interactive and informative.
+By integrating public trend signals, the Local Artists Directory can provide more personalized recommendations and improve user engagement. This will help users discover local artists more effectively and encourage interaction with their work.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
