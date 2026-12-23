@@ -8189,3 +8189,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - 51bodila/all-uncensored-ai
+
+## 2026-12-23 — web-learn-2026-12-23T21
+
+Enhance Local Artists Directory with Public Trend Signals
+
+By integrating public trend signals, the Local Artists Directory can offer more personalized and relevant artist recommendations to users. This will help in increasing user engagement and discovering new local talent.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- 51bodila/all-uncensored-ai
