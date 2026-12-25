@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory with Public Trend Signals
 
-By integrating public trend signals, the Local Artists Directory can better showcase local artists and their work. This improvement will attract more users and increase engagement through modern web technologies.
+By integrating public trend signals like open-source AI and community organizing efforts, the Local Artists Directory can improve its discoverability and user engagement. This will help local artists gain more visibility and support within their communities.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
