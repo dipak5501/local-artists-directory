@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Artists Directory
+**Latest:** Enhance Local Artists Directory with Modern Trends
 
-Improve the user experience and functionality of the Local Artists Directory by integrating real-time artist updates, adding interactive portfolio features, and implementing a community rating system.
+Integrate real-time artist updates and interactive features to attract more users, and leverage AI for personalized recommendations. Implement a clean, modern design inspired by recent web trends.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
