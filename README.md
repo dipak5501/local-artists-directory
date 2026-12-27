@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Artists Directory with Public Trend Signals
 
-Integrate real-time data from public repositories to provide users with the latest trends in local art, enhancing user engagement and discovery. Implement interactive features based on user preferences for a more personalized experience.
+Integrate real-time data and user engagement insights from public repositories to improve the Local Artists Directory, making it more interactive and relevant for users discovering local artists.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
