@@ -8873,3 +8873,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - fursonek/smooth
+
+## 2026-12-28 — web-learn-2026-12-28T20
+
+Enhance Local Artists Directory
+
+By integrating real-time public trend signals, the Local Artists Directory can better showcase local artists and their work. This will attract more visitors and support for local talent.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
