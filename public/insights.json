@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T07:48:42.848Z",
+  "updatedAt": "2026-12-28T10:57:00.475Z",
   "app": "Local Artists Directory",
-  "headline": "Enhance Local Artists Directory with Modern Features",
-  "summary": "Integrate real-time artist updates and interactive user feedback to boost engagement, and adopt modern UI/UX practices for a smoother browsing experience.",
+  "headline": "Enhance Local Artists Directory with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Artists Directory can offer more relevant and engaging content to users, helping them discover local artists and their work more effectively. This improvement will make the app more dynamic and user-friendly.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 45685
+      "score": 45831
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 33921
+      "score": 33971
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 25641
+      "score": 25703
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12130
+      "score": 12153
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 9488
+      "score": 9788
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 8339
+      "score": 8388
     }
   ]
 }
