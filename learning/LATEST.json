@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-02T03:54:56.032Z",
-  "featureId": "web-learn-2027-01-02T03",
+  "at": "2027-01-02T07:03:15.363Z",
+  "featureId": "web-learn-2027-01-02T07",
   "slug": "local-artists",
   "idea": {
     "headline": "Enhance Local Artists Directory",
-    "summary": "Integrate modern UI/UX elements to improve user engagement and navigation, incorporate real-time artist updates using webhooks, and implement a search filter for location-based searches.",
+    "summary": "Integrate modern UI/UX trends to improve user engagement and discoverability of local artists. Implement real-time location services for more relevant artist listings. Add interactive features like artist portfolios and virtual galleries.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 15604
+      "score": 15784
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 9214
+      "score": 9289
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8621
+      "score": 8643
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 7117
+      "score": 7137
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 6419
+      "score": 6452
     },
     {
       "source": "github_search",
       "title": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "score": 5524
+      "score": 5669
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "score": 5385
+      "score": 5522
     },
     {
       "source": "github_search",
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "score": 5364
+      "score": 5471
     },
     {
       "source": "github_search",
       "title": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "score": 3668
+      "score": 3703
     },
     {
       "source": "github_search",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "score": 3646
+      "score": 3656
     },
     {
       "source": "github_search",
       "title": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "score": 3154
+      "score": 3163
     },
     {
       "source": "github_search",
       "title": "mino-minomushi/NatuPy",
       "url": "https://github.com/mino-minomushi/NatuPy",
-      "score": 2600
+      "score": 2717
     }
   ]
 }
