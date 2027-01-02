@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Artists Directory with Modern UI/UX
+**Latest:** Enhance Local Artists Directory
 
-Integrate smooth animations and transitions from fursonek/smooth to create a more engaging user experience. Utilize the Bloodshot color palette for anomalyco/bloodshot to enhance visual appeal, making it easier for users to navigate through artist profiles. Implement responsive design techniques from yetone/alma to ensure the app is accessible on various devices.
+Integrate modern UI/UX elements to improve user engagement and navigation, incorporate real-time artist updates using webhooks, and implement a search filter for location-based searches.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
